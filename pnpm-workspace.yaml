@@ -1,0 +1,6 @@
+packages:
+  - apps/*
+minimumReleaseAgeExclude:
+  - '@takazudo/*'
+allowBuilds:
+  workerd: false
