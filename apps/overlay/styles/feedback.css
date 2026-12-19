@@ -1,0 +1,31 @@
+.ring {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border: 6px solid currentColor;
+  border-radius: 50%;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    78% 100%,
+    50% 50%,
+    22% 100%,
+    0 100%
+  );
+}
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ring {
+    animation: turn 0.8s linear infinite;
+  }
+}
+@media (forced-colors: active) {
+  .ring {
+    color: CanvasText;
+  }
+}

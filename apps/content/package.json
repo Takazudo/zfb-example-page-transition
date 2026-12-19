@@ -1,0 +1,29 @@
+{
+  "name": "transition-content",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "dev": "zfb dev",
+    "check": "zfb check",
+    "build": "zfb build --strict-broken",
+    "preview": "zfb preview"
+  },
+  "dependencies": {
+    "@takazudo/zfb": "10.0.0",
+    "@takazudo/zfb-runtime": "10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.0",
+    "typescript": "5.9.3"
+  },
+  "files": [
+    "components",
+    "pages",
+    "public",
+    "styles",
+    "tsconfig.json",
+    "zfb.config.json"
+  ]
+}

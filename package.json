@@ -1,0 +1,19 @@
+{
+  "name": "zfb-example-page-transition",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "check": "pnpm -r check",
+    "build": "pnpm -r build",
+    "test": "playwright test",
+    "verify": "node tests/verify.mjs",
+    "dry-run": "pnpm -r exec cf deploy ./dist --dry-run"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "pngjs": "7.0.0",
+    "cf": "1.1.0",
+    "prettier": "3.6.2"
+  }
+}
