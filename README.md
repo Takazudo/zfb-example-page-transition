@@ -12,11 +12,13 @@ its own CSS. There is no shared runtime, adapter or example package to install.
 
 ## Run one
 
-Use Node.js 26.15.0 and pnpm 12.26.0. The CLI and runtime are both
-`10.0.0` from npm. From the repository root, substituting `overlay` or
-`dialog` for `content` as needed, run
+Use mise to install Node.js 26.13.1 and pnpm 12.26.0 (`engines.node` is
+`>=26.13.1`). The CLI and runtime are both `10.0.1` from npm. From the
+repository root, substituting `overlay` or `dialog` for `content` as needed,
+run
 
 ```sh
+mise install
 pnpm install --frozen-lockfile
 pnpm --dir apps/content check
 pnpm --dir apps/content build

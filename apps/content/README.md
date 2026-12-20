@@ -1,6 +1,6 @@
 # Keep the shell, replace the article
 
-Use Node.js 26.15.0, pnpm 12.26.0 and the pinned ZFB 10.0.0 packages.
+Use mise with Node.js 26.13.1, pnpm 12.26.0 and the pinned ZFB 10.0.1 packages.
 From the repository root run
 
 ```sh

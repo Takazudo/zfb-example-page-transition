@@ -19,7 +19,8 @@ and workers.dev disabled. Provide `CLOUDFLARE_ACCOUNT_ID` and a scoped
 deploying these Workers. No DNS or zone administration in CI. Confirm the
 scope before enabling delivery. Do not also enable Workers Builds.
 
-[Sites](.github/workflows/sites.yml) verifies PRs without deployment secrets.
+[Sites](.github/workflows/sites.yml) installs Node.js 26.13.1 and pnpm 12.26.0
+from `mise.toml`, then verifies PRs without deployment secrets.
 Pushes to main serialize without interrupting an upload. After verification,
 [deploy.mjs](tests/deploy.mjs) checks the dry-run configs, requires existing
 Workers, checks main before each upload and runs `pnpm exec cf deploy ./dist`

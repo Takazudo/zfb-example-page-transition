@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=26.13.1"
+  },
   "scripts": {
     "dev": "zfb dev",
     "check": "zfb check",
@@ -11,12 +14,12 @@
     "preview": "zfb preview"
   },
   "dependencies": {
-    "@takazudo/zfb": "10.0.0",
-    "@takazudo/zfb-runtime": "10.0.0"
+    "@takazudo/zfb": "10.0.1",
+    "@takazudo/zfb-runtime": "10.0.1"
   },
   "devDependencies": {
-    "@types/node": "22.19.0",
-    "typescript": "5.9.3"
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
   },
   "files": [
     "components",
