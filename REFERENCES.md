@@ -4,8 +4,8 @@ All fixtures, illustrations and example implementations here are original.
 No reference project code or artwork is vendored. The following are behavior
 and configuration references. Package licenses travel with the npm packages.
 
-- [ZFB release source](https://github.com/Takazudo/zudo-front-builder/tree/8cc115a00a8d68d8f900dd4fded428ef1ed36cf8/packages/zfb-runtime/src/client-router)
-  corresponds to the npm gitHead of both `10.0.0` packages. It includes
+- [ZFB release source](https://github.com/Takazudo/zudo-front-builder/tree/c7e16103064266eb0efacfed7afc2e69b9b8ef4b/packages/zfb-runtime/src/client-router)
+  corresponds to the npm gitHead of both `10.0.1` packages. It includes
   [the empty fragment fix](https://github.com/Takazudo/zudo-front-builder/commit/dd4097a82931f4d44ab70ff7b5df3e27c8beb41e).
   Compare the installed `dist/client-router/{events,router}.js` with the
   [router guide](https://zfb.zudolab.dev/docs/build-with-zfb/components-interactivity/client-side-routing/).
