@@ -4,11 +4,11 @@ Pick a directory and take it with you. Each example is a complete static site
 with real links, zudo-react server markup, a persistent navigation Island and
 its own CSS. There is no shared runtime, adapter or example package to install.
 
-| I need to… | Start here | Try |
-| --- | --- | --- |
-| Keep the masthead still while reading | [Content](apps/content) | Open the field notes and return from the last paragraph. |
-| Explain a slow document request | [Overlay](apps/overlay) | Compare the ordinary link with the labeled 1.5 s delay. |
-| Replace a graphic in a dialog | [Dialog](apps/dialog) | Open Sun, choose Peak, press Back and then Forward. |
+| I need to… | Start here | Live demo | Try |
+| --- | --- | --- | --- |
+| Keep the masthead still while reading | [Content](apps/content) | [Open Content demo](https://zfb-example-page-transition.zudolab.dev/) | Open the field notes and return from the last paragraph. |
+| Explain a slow document request | [Overlay](apps/overlay) | [Open Overlay demo](https://zfb-example-page-transition-overlay.zudolab.dev/) | Compare the ordinary link with the labeled 1.5 s delay. |
+| Replace a graphic in a dialog | [Dialog](apps/dialog) | [Open Dialog demo](https://zfb-example-page-transition-dialog.zudolab.dev/) | Open Sun, choose Peak, press Back and then Forward. |
 
 ## Run one
 
