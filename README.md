@@ -13,7 +13,7 @@ its own CSS. There is no shared runtime, adapter or example package to install.
 ## Run one
 
 Use mise to install Node.js 26.13.1 and pnpm 12.26.0 (`engines.node` is
-`>=26.13.1`). The CLI and runtime are both `10.0.1` from npm. From the
+`>=26.13.1`). The CLI and runtime are both `10.2.1` from npm. From the
 repository root, substituting `overlay` or `dialog` for `content` as needed,
 run
 

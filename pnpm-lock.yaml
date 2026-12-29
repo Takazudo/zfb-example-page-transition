@@ -201,11 +201,11 @@ importers:
   apps/content:
     dependencies:
       '@takazudo/zfb':
-        specifier: 10.0.1
-        version: 10.0.1
+        specifier: 10.2.1
+        version: 10.2.1
       '@takazudo/zfb-runtime':
-        specifier: 10.0.1
-        version: 10.0.1(@takazudo/zfb@10.0.1)
+        specifier: 10.2.1
+        version: 10.2.1(@takazudo/zfb@10.2.1)
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -217,11 +217,11 @@ importers:
   apps/dialog:
     dependencies:
       '@takazudo/zfb':
-        specifier: 10.0.1
-        version: 10.0.1
+        specifier: 10.2.1
+        version: 10.2.1
       '@takazudo/zfb-runtime':
-        specifier: 10.0.1
-        version: 10.0.1(@takazudo/zfb@10.0.1)
+        specifier: 10.2.1
+        version: 10.2.1(@takazudo/zfb@10.2.1)
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -233,11 +233,11 @@ importers:
   apps/overlay:
     dependencies:
       '@takazudo/zfb':
-        specifier: 10.0.1
-        version: 10.0.1
+        specifier: 10.2.1
+        version: 10.2.1
       '@takazudo/zfb-runtime':
-        specifier: 10.0.1
-        version: 10.0.1(@takazudo/zfb@10.0.1)
+        specifier: 10.2.1
+        version: 10.2.1(@takazudo/zfb@10.2.1)
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -490,43 +490,43 @@ packages:
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
 
-  '@takazudo/zfb-darwin-arm64@10.0.1':
-    resolution: {integrity: sha512-w1cR+Bj3+SmRzALI3I4HQANZOtA3VZHZwkP8Iqg1FcZlAhiJrNGjr1OYnhGNLkyWLRh1Yr2GUUwyid14OlZuDA==}
+  '@takazudo/zfb-darwin-arm64@10.2.1':
+    resolution: {integrity: sha512-gH7FcpbpP6Dv4REBWbWOAfURC0eeoG21gj0ogK/IEg9bkaotOKH6xiYuSOdKBAIjbvMgUnsWm0nt0oawFkjmtg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@takazudo/zfb-darwin-x64@10.0.1':
-    resolution: {integrity: sha512-bB27Uz3+4NewLwp/jkGmtPeMBDkK+juivEwMtSQyOYvqmRq/JGv7tdfTDFw+saVyeQnynlNDwGQ0122sYkyawg==}
+  '@takazudo/zfb-darwin-x64@10.2.1':
+    resolution: {integrity: sha512-v8qD+tmLSULbqHsngcaW6FAMjd1rF15OUl472zGJnMljU1SDM6+KADdPepQ6bg8F5u+0XDTjpiNwI8VRHoUOkQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@takazudo/zfb-linux-arm64-gnu@10.0.1':
-    resolution: {integrity: sha512-E3A8ub5vIri6NHvTSOA5cHNe5btGHkmXGRkC3jFu+uMqSXlIdxCemgi0e85/Bqo2LzbZpXmu+7HFNgbFs2vlDw==}
+  '@takazudo/zfb-linux-arm64-gnu@10.2.1':
+    resolution: {integrity: sha512-G7Lij+CpsDesAeXqBs5y/8w1OtutrU4Xs5zLpMDQwpeGd26lLzgBIoLb5zWMWww3H1T1OfTHFBFNIXBjSWwilA==}
     cpu: [arm64]
     os: [linux]
 
-  '@takazudo/zfb-linux-x64-gnu@10.0.1':
-    resolution: {integrity: sha512-i8AhNYccsIIRFoZKY8+jo2O5dV8tHFI7Q05K3Ls51C3/aPBfJ8jK8KiDFVxVNJplP2p0tZm2Z0pSY3caKnyL+A==}
+  '@takazudo/zfb-linux-x64-gnu@10.2.1':
+    resolution: {integrity: sha512-hVN4CUIegR5l9lRgKiUh3bZUxdyOzW08kGO57Op2dugL66JE3N9cui52NSQbzEEXfxAokdczxhMctQ18mr+uVA==}
     cpu: [x64]
     os: [linux]
 
-  '@takazudo/zfb-runtime@10.0.1':
-    resolution: {integrity: sha512-nSM+clgFEsVhsHl+ISl7wjQgZWNXHXt1PSH/PMVTe13WljaEB9jrEp7mRXFmaTu/dRTeen6TJ/1WSDb03rq6Nw==}
+  '@takazudo/zfb-runtime@10.2.1':
+    resolution: {integrity: sha512-0veXYPCzAxjkQOwR9LUNbv3TWgqeAgBicH727OTonApUDVQpzNpBqsVsBNhGZrq1bqfEq/0gUFG65Frkt+ia6Q==}
     engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
     peerDependencies:
-      '@takazudo/zfb': 10.0.1
+      '@takazudo/zfb': 10.2.1
 
-  '@takazudo/zfb-slugify@10.0.1':
-    resolution: {integrity: sha512-b3Qw4UHtrp712kgsH7T5uYAYjMQ3mURdzZaBD7XghiXoHU15hG05Fs9t3vhlNuge98JMQMmtpQMcs+KAvnD5dg==}
+  '@takazudo/zfb-slugify@10.2.1':
+    resolution: {integrity: sha512-tXptdPb93lkluWU2JWq/q4tZfiEr79rpvYinGDyBQ6xMErJRNLGVdeb9HthyPBHyckPHes/906U9gpJbOe9Y0g==}
     engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
 
-  '@takazudo/zfb-win32-x64-msvc@10.0.1':
-    resolution: {integrity: sha512-F+xkAfE/9XG3/ymwQ34mcLL007nVwFmum6vSDFguRvQh3cbP9daTCN15HhsRzIkifEgtg87rPZA5n9IxnEuK6g==}
+  '@takazudo/zfb-win32-x64-msvc@10.2.1':
+    resolution: {integrity: sha512-IDEekWdQ9lOjTZXqYin0kg17hiuXU29xaPIzEmGOqaEyJ7uor2X+QDuUFlAsMW3BZoeNVH0F5bh4JYYKdaT+UQ==}
     cpu: [x64]
     os: [win32]
 
-  '@takazudo/zfb@10.0.1':
-    resolution: {integrity: sha512-XidlCg0WWGNknlLjB60EeqOxiba66n7qqUBAXuVrQm4sxvvob3UDfSqPqlOkrkGCsX7P8mYUtBleG4xhaUCTpQ==}
+  '@takazudo/zfb@10.2.1':
+    resolution: {integrity: sha512-Dpbu8Aq8hBq9Xl3Lo9Pzc6teEo41HmhakO7G9vbdWnsCvQdG2JwWd5c4ecQrw+mydS3rPkCL6JA+i/DjXWyZ1g==}
     engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
     hasBin: true
 
@@ -678,8 +678,8 @@ packages:
   error-stack-parser-es@1.0.5:
     resolution: {integrity: sha512-5qucVt2XcuGMcEGgWI7i+yZpmpByQ8J1lHhcL7PwqCwu9FPP3VUXzT4ltHe5i2z9dePwEHcDVOAfSnHsOlCXRA==}
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   kleur@4.1.5:
@@ -954,37 +954,37 @@ snapshots:
 
   '@speed-highlight/core@1.2.24': {}
 
-  '@takazudo/zfb-darwin-arm64@10.0.1':
+  '@takazudo/zfb-darwin-arm64@10.2.1':
     optional: true
 
-  '@takazudo/zfb-darwin-x64@10.0.1':
+  '@takazudo/zfb-darwin-x64@10.2.1':
     optional: true
 
-  '@takazudo/zfb-linux-arm64-gnu@10.0.1':
+  '@takazudo/zfb-linux-arm64-gnu@10.2.1':
     optional: true
 
-  '@takazudo/zfb-linux-x64-gnu@10.0.1':
+  '@takazudo/zfb-linux-x64-gnu@10.2.1':
     optional: true
 
-  '@takazudo/zfb-runtime@10.0.1(@takazudo/zfb@10.0.1)':
+  '@takazudo/zfb-runtime@10.2.1(@takazudo/zfb@10.2.1)':
     dependencies:
-      '@takazudo/zfb': 10.0.1
-      hono: 4.13.27
+      '@takazudo/zfb': 10.2.1
+      hono: 4.13.28
 
-  '@takazudo/zfb-slugify@10.0.1': {}
+  '@takazudo/zfb-slugify@10.2.1': {}
 
-  '@takazudo/zfb-win32-x64-msvc@10.0.1':
+  '@takazudo/zfb-win32-x64-msvc@10.2.1':
     optional: true
 
-  '@takazudo/zfb@10.0.1':
+  '@takazudo/zfb@10.2.1':
     dependencies:
-      '@takazudo/zfb-slugify': 10.0.1
+      '@takazudo/zfb-slugify': 10.2.1
     optionalDependencies:
-      '@takazudo/zfb-darwin-arm64': 10.0.1
-      '@takazudo/zfb-darwin-x64': 10.0.1
-      '@takazudo/zfb-linux-arm64-gnu': 10.0.1
-      '@takazudo/zfb-linux-x64-gnu': 10.0.1
-      '@takazudo/zfb-win32-x64-msvc': 10.0.1
+      '@takazudo/zfb-darwin-arm64': 10.2.1
+      '@takazudo/zfb-darwin-x64': 10.2.1
+      '@takazudo/zfb-linux-arm64-gnu': 10.2.1
+      '@takazudo/zfb-linux-x64-gnu': 10.2.1
+      '@takazudo/zfb-win32-x64-msvc': 10.2.1
 
   '@types/node@26.6.12':
     dependencies:
@@ -1075,7 +1075,7 @@ snapshots:
 
   error-stack-parser-es@1.0.5: {}
 
-  hono@4.13.27: {}
+  hono@4.13.28: {}
 
   kleur@4.1.5: {}
 

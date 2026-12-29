@@ -1,6 +1,6 @@
 # Give a slow request visible feedback
 
-Use mise with Node.js 26.13.1, pnpm 12.26.0 and the pinned ZFB 10.0.1 packages.
+Use mise with Node.js 26.13.1, pnpm 12.26.0 and the pinned ZFB 10.2.1 packages.
 From the repository root run
 
 ```sh
